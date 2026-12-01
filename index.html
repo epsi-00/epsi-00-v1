@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Name's portfolio</title>
+  </head>
+  <body>
+    <div class="app" id="app">
+      <!-- CENTER: main page / project page -->
+      <main class="panel main" id="main">
+        <div id="home">
+          <nav class="nav">
+            <a href="#about">About</a>
+            <a href="#stack">Tech Stack</a>
+            <a href="#education">Education</a>
+            <a href="#experiences">Experiences</a>
+          </nav>
+
+          <section id="about" class="intro">
+            <div class="hero-art">
+              <canvas
+                id="ascii"
+                role="img"
+                aria-label="ASCII art portrait"
+              ></canvas>
+            </div>
+            <div class="hero-text">
+              <div class="kicker">Hello, world</div>
+              <h1>I'm <span class="ownerName">Name</span>.</h1>
+              <p>
+                A Software Developer student. Curious about AI, Software
+                Engineering, and Cloud Computing.
+              </p>
+              <p>I'm open to collaborations and internships.</p>
+              <p>and yes my portfolio is Spotify-inspired.</p>
+              <div class="contact">
+              <a href="mailto:felcoleen00@gmail.com" aria-label="Email" title="Email">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/fel-coleen-jamboy-a97919313/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <a href="https://github.com/epsi-00" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              </a>
+            </div>
+          </section>
+
+          <section id="stack">
+            <h2>Tech Stack</h2>
+            <div class="stack">
+              <div class="grp">
+                <h3>Languages</h3>
+                <div class="chips">
+                  <span class="chip">HTML</span><span class="chip">CSS</span
+                  ><span class="chip">JavaScript</span
+                  ><span class="chip">Python</span>
+                </div>
+              </div>
+              <div class="grp">
+                <h3>Data &amp; Libraries</h3>
+                <div class="chips">
+                  <span class="chip">pandas</span
+                  ><span class="chip">Jupyter</span>
+                </div>
+              </div>
+              <div class="grp">
+                <h3>Tools</h3>
+                <div class="chips">
+                  <span class="chip">Git</span><span class="chip">VS Code</span
+                  ><span class="chip">Figma</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="education">
+            <h2>Education</h2>
+            <div class="tl">
+              <div class="ed">
+                <b>Mapúa Malayan Digital College (MMDC)</b>
+                <div class="when">BS-IT Major in Software Development • 2025 – Present</div>
+                <p>
+                  Pursuing a degree in Software Development with a focus in programming, software enginnering, and application development.
+                </p>
+              </div>
+              <div class="ed">
+                <b>Mapúa University (Makati)</b>
+                <div class="when">Bachelor of Science in Information Technology • 2024-2025</div>
+                <p>Achievements: Dean's Lister (S.Y. 2024-2025)</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="experiences">
+            <h2>Experiences</h2>
+            <div class="tl">
+              <div class="ed">
+                <b>Content & Advertising Editor</b>
+                <div class="when">The Digital Fort • Aug2026 – Present</div>
+                <p>• Coordinate monthly task assignments through the department's marketing calendar.</p>
+                <p>• Manage cross-department workflows between Editorial and Creatives teams.</p>
+                <p>• Review publication materials for quality, consistency, and compliance with content guidelines.</p>
+              </div>
+              <div class="ed">
+                <b>Student Secretariat - Marketing Commitee (Volunteer)</b>
+                <div class="when">Mapúa Malayan Digital College (MMDC) • Feb 2026 - Mar 2026 </div>
+                <p>• Develop and refine promotional materials to maintain visual consistency and quality.</p>
+                <p>• Collaborate with marketing teams and school authorities to coordinate event requirements.</p>
+                <p>• Deliver publication and promotional assets within established timelines.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div id="proj" hidden></div>
+
+        <footer class="foot">
+          made with &lt;3 by <b class="ownerName">Fel</b> | v 1.0.0
+        </footer>
+        
+      </main>
+
+      <!-- RIGHT: logo + projects (always open) -->
+      <aside class="side">
+        <div class="logo">
+          <div class="mark">FC</div>
+          <span id="brand">Name's portfolio</span>
+        </div>
+        <div class="lib">
+          <h3 class="libhead">Your Projects</h3>
+          <div class="grid" id="grid"></div>
+        </div>
+      </aside>
+
+      <!-- BOTTOM: music-style player (hidden until a project is picked) -->
+      <div class="player" id="player" hidden>
+        <div class="pl-left">
+          <div id="rcover"></div>
+          <div class="pl-info">
+            <div class="pl-title" id="rtitle"></div>
+            <div class="tag" id="rsub"></div>
+          </div>
+        </div>
+
+        <div class="pl-mid">
+          <div class="btns">
+            <button
+              class="ic"
+              id="shuffle"
+              aria-label="Shuffle"
+              aria-pressed="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M16 3h5v5" />
+                <path d="M4 20 21 3" />
+                <path d="M21 16v5h-5" />
+                <path d="M15 15l6 6" />
+                <path d="M4 4l5 5" />
+              </svg>
+            </button>
+            <button class="ic" id="prev" aria-label="Previous">
+              <svg
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+                fill="currentColor"
+              >
+                <path d="M6 5h2v14H6zM20 5v14L9 12z" />
+              </svg>
+            </button>
+            <button class="play" id="pp" aria-label="Pause"></button>
+            <button class="ic" id="next" aria-label="Next">
+              <svg
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+                fill="currentColor"
+              >
+                <path d="M16 5h2v14h-2zM4 5v14l11-7z" />
+              </svg>
+            </button>
+            <button
+              class="ic"
+              id="repeat"
+              aria-label="Repeat"
+              aria-pressed="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m17 2 4 4-4 4" />
+                <path d="M3 11v-1a4 4 0 0 1 4-4h14" />
+                <path d="m7 22-4-4 4-4" />
+                <path d="M21 13v1a4 4 0 0 1-4 4H3" />
+              </svg>
+            </button>
+          </div>
+          <div class="bar">
+            <span id="cur">0:00</span>
+            <div class="track"><div class="fill" id="fill"></div></div>
+            <span id="tot">0:05</span>
+          </div>
+        </div>
+
+        <div class="pl-right">
+          <button
+            class="ic"
+            id="close"
+            aria-label="Close player"
+            title="Close player"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            >
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+          <button class="pill" id="open">View project</button>
+        </div>
+      </div>
+      
+    </div>
+
+    <script src="projects.js"></script>
+    <script src="ascii.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
